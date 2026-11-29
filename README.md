@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  🥇 <b>1º lugar no evento NEXT - GoodWe</b><br/>
+  🏆 <b>Bicampeão em 1º lugar:</b> Challenge GoodWe 2025 (BotSolar) e Challenge CCR Motiva 2026 (GreenV)<br/>
   📚 <b>Aprendendo:</b> React Native e Go (Golang)<br/>
   🎯 <b>Interesses:</b> IA, Cybersecurity, DevOps e energias renováveis
 </p>
@@ -25,8 +25,8 @@
 <h2 align="center">📈 GitHub Stats</h2>
 
 <p align="center">
-  <img height="120" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=RyanBragajr&show_icons=true&count_private=true&include_all_commits=true&hide=stars,prs,issues&hide_rank=true&card_width=330&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20Ryan&hide_border=true&border_radius=16&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3&icon_color=95D5B2&ring_color=52D6B4" alt="Estatísticas do GitHub do Ryan" />
-  <img height="120" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=RyanBragajr&layout=compact&langs_count=10&locale=pt-br&hide_border=true&border_radius=16&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3" alt="Linguagens mais usadas" />
+  <img height="120" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/stats.svg" alt="Estatísticas do GitHub do Ryan" />
+  <img height="120" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/top-langs.svg" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
@@ -40,19 +40,19 @@
 <h3 align="center">🤝 Projetos em equipe</h3>
 
 <p align="center">
-  <a href="https://github.com/RyanBragajr/Challenge.BotSolar-GoodWe"><img width="260" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=RyanBragajr&repo=Challenge.BotSolar-GoodWe&theme=react&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3&hide_border=false&border_color=52D6B4&icon_color=95D5B2&show_icons=true&show_description=false" alt="Challenge.BotSolar-GoodWe"></a>
-  <a href="https://github.com/RyanBragajr/Challenger.GreenV-CCR.Motiva"><img width="260" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=RyanBragajr&repo=Challenger.GreenV-CCR.Motiva&theme=react&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3&hide_border=true&icon_color=95D5B2&show_icons=true&show_description=false" alt="Challenger.GreenV-CCR.Motiva"></a>
-  <a href="https://github.com/RyanBragajr/Mobile.CPAD-CP2-Cantina.App"><img width="260" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=RyanBragajr&repo=Mobile.CPAD-CP2-Cantina.App&theme=react&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3&hide_border=true&icon_color=95D5B2&show_icons=true&show_description=false" alt="Mobile.CPAD-CP2-Cantina.App"></a>
+  <a href="https://github.com/RyanBragajr/Challenge.BotSolar-GoodWe"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-botsolar.svg" alt="Challenge.BotSolar-GoodWe"></a>
+  <a href="https://github.com/RyanBragajr/Challenger.GreenV-CCR.Motiva"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-greenv.svg" alt="Challenger.GreenV-CCR.Motiva"></a>
+  <a href="https://github.com/RyanBragajr/Mobile.CPAD-CP2-Cantina.App"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-cantina.svg" alt="Mobile.CPAD-CP2-Cantina.App"></a>
 </p>
 
-<p align="center">🏆 <b>BotSolar</b>: projeto vencedor do Challenge GoodWe 2025</p>
+<p align="center">🏆 Projetos campeões em 1º lugar: <b>BotSolar</b> (Challenge GoodWe 2025) e <b>GreenV</b> (Challenge CCR Motiva 2026)</p>
 
 <h3 align="center">💻 Projetos pessoais e acadêmicos</h3>
 
 <p align="center">
-  <a href="https://github.com/RyanBragajr/POO-CP5-4S"><img width="260" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=RyanBragajr&repo=POO-CP5-4S&theme=react&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3&hide_border=true&icon_color=95D5B2&show_icons=true" alt="POO-CP5-4S"></a>
-  <a href="https://github.com/RyanBragajr/CP01.Application-Development"><img width="260" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=RyanBragajr&repo=CP01.Application-Development&theme=react&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3&hide_border=true&icon_color=95D5B2&show_icons=true" alt="CP01.Application-Development"></a>
-  <a href="https://github.com/RyanBragajr/Python.AulasPCP"><img width="260" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=RyanBragajr&repo=Python.AulasPCP&theme=react&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3&hide_border=true&icon_color=95D5B2&show_icons=true" alt="Python.AulasPCP"></a>
+  <a href="https://github.com/RyanBragajr/POO-CP5-4S"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-poo-cp5.svg" alt="POO-CP5-4S"></a>
+  <a href="https://github.com/RyanBragajr/CP01.Application-Development"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-cp01.svg" alt="CP01.Application-Development"></a>
+  <a href="https://github.com/RyanBragajr/Python.AulasPCP"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-aulas-pcp.svg" alt="Python.AulasPCP"></a>
 </p>
 
 <br/>
