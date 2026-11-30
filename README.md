@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=52D6B4&center=true&vCenter=true&width=500&lines=Ol%C3%A1%2C+eu+sou+o+Ryan!;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+FIAP+Paulista;Da+Enfermagem+para+a+Tecnologia" alt="Olá, eu sou o Ryan! Ciência da Computação na FIAP Paulista. Da Enfermagem para a Tecnologia." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=52D6B4&center=true&vCenter=true&width=500&lines=Ol%C3%A1%2C+eu+sou+o+Ryan!;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%40+FIAP+Paulista;Bicampe%C3%A3o+nos+Challenges+da+FIAP;Da+Enfermagem+para+a+Tecnologia" alt="Olá, eu sou o Ryan! Ciência da Computação na FIAP Paulista. Bicampeão nos Challenges da FIAP. Da Enfermagem para a Tecnologia." />
 </p>
 
 <h2 align="center">👋 Sobre mim</h2>
@@ -16,6 +16,7 @@
 
 <p align="center">
   🏆 <b>Bicampeão em 1º lugar:</b> Challenge GoodWe 2025 (BotSolar) e Challenge CCR Motiva 2026 (GreenV)<br/>
+  💼 <b>Buscando:</b> estágio em desenvolvimento de software<br/>
   📚 <b>Aprendendo:</b> React Native e Go (Golang)<br/>
   🎯 <b>Interesses:</b> IA, Cybersecurity, DevOps e energias renováveis
 </p>
@@ -47,6 +48,8 @@
 
 <p align="center">🏆 Projetos campeões em 1º lugar: <b>BotSolar</b> (Challenge GoodWe 2025) e <b>GreenV</b> (Challenge CCR Motiva 2026)</p>
 
+<p align="center">🎬 <a href="https://www.youtube.com/watch?v=kRdJpBNVDF8">Veja o BotSolar funcionando (vídeo de 5 min)</a></p>
+
 <h3 align="center">💻 Projetos pessoais e acadêmicos</h3>
 
 <p align="center">
@@ -54,6 +57,8 @@
   <a href="https://github.com/RyanBragajr/CP01.Application-Development"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-cp01.svg" alt="CP01.Application-Development"></a>
   <a href="https://github.com/RyanBragajr/Python.AulasPCP"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-aulas-pcp.svg" alt="Python.AulasPCP"></a>
 </p>
+
+<p align="center">🌐 CP01 no navegador: <a href="https://ryanbragajr.github.io/CP01.Application-Development/curriculo.html">Currículo</a> · <a href="https://ryanbragajr.github.io/CP01.Application-Development/startup.html">Startup Alita NewTech</a></p>
 
 <br/>
 
