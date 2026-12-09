@@ -46,10 +46,6 @@
   <a href="https://github.com/RyanBragajr/Mobile.CPAD-CP2-Cantina.App"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-cantina.svg" alt="Mobile.CPAD-CP2-Cantina.App"></a>
 </p>
 
-<p align="center">🏆 Projetos campeões em 1º lugar: <b>BotSolar</b> (Challenge GoodWe 2025) e <b>GreenV</b> (Challenge CCR Motiva 2026)</p>
-
-<p align="center">🎬 <a href="https://www.youtube.com/watch?v=kRdJpBNVDF8">Veja o BotSolar funcionando (vídeo de 5 min)</a></p>
-
 <h3 align="center">💻 Projetos pessoais e acadêmicos</h3>
 
 <p align="center">
