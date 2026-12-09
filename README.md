@@ -53,6 +53,7 @@
 <h3 align="center">💻 Projetos pessoais e acadêmicos</h3>
 
 <p align="center">
+  <a href="https://github.com/RyanBragajr/imoney"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-imoney.svg" alt="IMoney"></a>
   <a href="https://github.com/RyanBragajr/POO-CP5-4S"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-poo-cp5.svg" alt="POO-CP5-4S"></a>
   <a href="https://github.com/RyanBragajr/CP01.Application-Development"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-cp01.svg" alt="CP01.Application-Development"></a>
   <a href="https://github.com/RyanBragajr/Python.AulasPCP"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-aulas-pcp.svg" alt="Python.AulasPCP"></a>

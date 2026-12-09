@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - name: Gerar snake.svg nas cores azul-marinho e verde-água
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b  # v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
@@ -24,7 +24,7 @@ jobs:
             dist/snake-light.svg?color_snake=#1d3557&color_dots=#ebedf0,#a8dadc,#52d6b4,#2a9d8f,#1d3557
 
       - name: Card de estatísticas
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
         with:
           card: stats
           options: username=RyanBragajr&show_icons=true&include_all_commits=true&hide=stars,prs,issues&hide_rank=true&card_width=330&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20Ryan&icon_color=95D5B2&ring_color=52D6B4&hide_border=true&border_radius=16&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
@@ -33,7 +33,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Card de linguagens mais usadas
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
         with:
           card: top-langs
           options: username=RyanBragajr&layout=compact&langs_count=4&locale=pt-br&hide_border=true&border_radius=16&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
@@ -42,7 +42,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Card do BotSolar (campeão)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
         with:
           card: pin
           options: username=RyanBragajr&repo=Challenge.BotSolar-GoodWe&show_icons=true&show_description=false&icon_color=95D5B2&hide_border=false&border_radius=16&border_color=52D6B4&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
@@ -51,7 +51,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Card do GreenV (campeão)
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
         with:
           card: pin
           options: username=RyanBragajr&repo=Challenger.GreenV-CCR.Motiva&show_icons=true&show_description=false&icon_color=95D5B2&hide_border=false&border_radius=16&border_color=52D6B4&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
@@ -60,7 +60,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Card do app da cantina
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
         with:
           card: pin
           options: username=RyanBragajr&repo=Mobile.CPAD-CP2-Cantina.App&show_icons=true&show_description=false&icon_color=95D5B2&hide_border=true&border_radius=16&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
@@ -68,8 +68,17 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
 
+      - name: Card do IMoney
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
+        with:
+          card: pin
+          options: username=RyanBragajr&repo=imoney&show_icons=true&description_lines_count=2&icon_color=95D5B2&hide_border=false&border_radius=16&border_color=52D6B4&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
+          path: dist/cards/pin-imoney.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
       - name: Card do POO-CP5
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
         with:
           card: pin
           options: username=RyanBragajr&repo=POO-CP5-4S&show_icons=true&description_lines_count=2&icon_color=95D5B2&hide_border=true&border_radius=16&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
@@ -78,7 +87,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Card do CP01
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
         with:
           card: pin
           options: username=RyanBragajr&repo=CP01.Application-Development&show_icons=true&description_lines_count=2&icon_color=95D5B2&hide_border=true&border_radius=16&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
@@ -87,7 +96,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Card do Python.AulasPCP
-        uses: stats-organization/github-readme-stats-action@v2
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
         with:
           card: pin
           options: username=RyanBragajr&repo=Python.AulasPCP&show_icons=true&description_lines_count=2&icon_color=95D5B2&hide_border=true&border_radius=16&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
@@ -96,7 +105,7 @@ jobs:
           fail_on_error: "true"
 
       - name: Publicar na branch output
-        uses: crazy-max/ghaction-github-pages@v5
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856  # v5
         with:
           target_branch: output
           build_dir: dist
