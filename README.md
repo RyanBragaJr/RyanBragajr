@@ -59,8 +59,6 @@
   <a href="https://github.com/RyanBragajr/Python.AulasPCP"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-aulas-pcp.svg" alt="Python.AulasPCP"></a>
 </p>
 
-<p align="center">🌐 CP01 no navegador: <a href="https://ryanbragajr.github.io/CP01.Application-Development/curriculo.html">Currículo</a> · <a href="https://ryanbragajr.github.io/CP01.Application-Development/startup.html">Startup Alita NewTech</a></p>
-
 <br/>
 
 <h2 align="center">🛠️ Tech Stack & Tools</h2>
