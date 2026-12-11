@@ -86,6 +86,15 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
 
+      - name: Card do atalho
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
+        with:
+          card: pin
+          options: username=RyanBragajr&repo=atalho&show_icons=true&description_lines_count=2&icon_color=95D5B2&hide_border=false&border_radius=16&border_color=52D6B4&bg_color=1D3557&title_color=52D6B4&text_color=E6EDF3
+          path: dist/cards/pin-atalho.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
       - name: Card do POO-CP5
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe  # v2
         with:
