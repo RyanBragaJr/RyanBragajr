@@ -49,6 +49,7 @@
 <h3 align="center">💻 Projetos pessoais e acadêmicos</h3>
 
 <p align="center">
+  <a href="https://github.com/RyanBragajr/patrimo"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-patrimo.svg" alt="Patrimo"></a>
   <a href="https://github.com/RyanBragajr/imoney"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-imoney.svg" alt="IMoney"></a>
   <a href="https://github.com/RyanBragajr/smartcv"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-smartcv.svg" alt="SmartCV"></a>
   <a href="https://github.com/RyanBragajr/atalho"><img width="260" src="https://raw.githubusercontent.com/RyanBragajr/RyanBragajr/output/cards/pin-atalho.svg" alt="atalho"></a>
